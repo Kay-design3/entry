@@ -15,7 +15,10 @@ app.use(express.json())
 app.post('/signup', (req,res) => {
     const { username, email, password } = req.body
      
+    const id = users.length + 1    
+
     const user = {
+        id,
         username,
         email,
         password
